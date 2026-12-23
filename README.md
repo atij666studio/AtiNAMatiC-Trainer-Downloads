@@ -1,6 +1,8 @@
 # AtiNAMatiC Trainer
 
-Free downloads of **AtiNAMatiC Trainer** by ATIJ STUDIO: a step-by-step app that captures your amp or pedal and trains a NAM model of it, or an AtiNAMatiC Omni model whose knob stays live. No Python, no cloud, all on your own computer.
+Free downloads of **AtiNAMatiC Trainer** by ATIJ STUDIO: a step-by-step app that records your amp or pedal and trains a .nam model of it, or an AtiNAMatiC Omni model, on your own computer.
+
+**Trainer only:** it is not a player or plugin. Play .nam files in any NAM player (for example AtiNAMatiC Tone). Omni models need AtiNAMatiC Omni.
 
 Get the latest version from [Releases](../../releases/latest):
 

@@ -6,8 +6,8 @@ Get the latest version from [Releases](../../releases/latest):
 
 | System | File |
 | --- | --- |
-| Windows 10/11 (64-bit) | `AtiNAMatiC-Trainer-<version>-Windows-Setup.exe` |
-| macOS 11+ (Apple silicon and Intel) | `AtiNAMatiC-Trainer-<version>-macOS-Installer.pkg` |
+| Windows 10/11 (64-bit) | `AtiNAMatiC-Trainer-<version>-Setup.exe` |
+| macOS 11+ (Apple silicon and Intel) | `AtiNAMatiC-Trainer-<version>-macOS.pkg` |
 | Linux x86_64 | `AtiNAMatiC-Trainer-<version>-Linux-x86_64.tar.gz` (extract, then run `./install.sh`) |
 
 The user manual (PDF) is attached to every release.
